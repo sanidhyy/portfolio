@@ -8,12 +8,9 @@ declare global {
       RESEND_API_KEY: string;
       RESEND_FROM_EMAIL: string;
       CONTACT_TO_EMAIL: string;
-      CONTACT_SITE_URL: string;
+      NEXT_PUBLIC_SITE_URL: string;
       RESEND_TEMPLATE_CONTACT_USER: string;
       RESEND_TEMPLATE_CONTACT_ADMIN: string;
-
-      // google verification key (optional) - used for domain verification on https://search.google.com/search-console
-      NEXT_PUBLIC_GOOGLE_VERIFICATION_KEY: string;
 
       // google recaptcha v3 keys
       NEXT_PUBLIC_RECAPTCHA_SITE_KEY: string;
