@@ -138,7 +138,7 @@ export async function POST(request: Request) {
   const userTemplateId = process.env.RESEND_TEMPLATE_CONTACT_USER;
   const adminTemplateId = process.env.RESEND_TEMPLATE_CONTACT_ADMIN;
   const adminEmail = process.env.CONTACT_TO_EMAIL || EXTRA_LINKS.email;
-  const siteUrl = (process.env.CONTACT_SITE_URL || "").replace(/\/$/, "");
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "").replace(/\/$/, "");
 
   if (!apiKey || !from || !userTemplateId || !adminTemplateId || !siteUrl) {
     console.error("Missing Resend environment variables.");

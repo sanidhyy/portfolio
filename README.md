@@ -11,7 +11,7 @@
 [![Github commits](https://flat.badgen.net/github/commits/sanidhyy/portfolio?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/portfolio/commits "Github commits")
 [![GitHub issues](https://flat.badgen.net/github/issues/sanidhyy/portfolio?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/portfolio/issues "GitHub issues")
 [![GitHub pull requests](https://flat.badgen.net/github/prs/sanidhyy/portfolio?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/portfolio/pulls "GitHub pull requests")
-[![Vercel status](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.sanidhyy.name/ "Vercel status")
+[![Vercel status](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.sanidhyy.dev/ "Vercel status")
 
 <!-- Table of Contents -->
 <details>
@@ -112,7 +112,7 @@ NEXT_TELEMETRY_DISABLED="1"
 RESEND_API_KEY="re_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 RESEND_FROM_EMAIL="Your Name <me@example.com>"
 CONTACT_TO_EMAIL="contact@example.com"
-CONTACT_SITE_URL="https://example.com"
+NEXT_PUBLIC_SITE_URL="https://example.com"
 RESEND_TEMPLATE_CONTACT_USER="contact-thank-you"
 RESEND_TEMPLATE_CONTACT_ADMIN="contact-admin"
 
@@ -121,16 +121,13 @@ NEXT_PUBLIC_RECAPTCHA_SITE_KEY="XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
 RECAPTCHA_SECRET_KEY="XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
 RECAPTCHA_MIN_SCORE="0.5"
 
-# google verification key (optional) - used for domain verification on https://search.google.com/search-console
-NEXT_PUBLIC_GOOGLE_VERIFICATION_KEY="XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
-
 ```
 
 5. Create an account at [Resend](https://resend.com "Resend") and [add + verify a sending domain](https://resend.com/domains "Resend domains").
 
 6. Create an API key at [Resend API Keys](https://resend.com/api-keys "Resend API keys") with **Sending access**. Copy it to `RESEND_API_KEY`.
 
-7. Set `RESEND_FROM_EMAIL` to an address on that verified domain. Set `CONTACT_TO_EMAIL` to the inbox that should receive new contact notifications. Set `CONTACT_SITE_URL` to your site's public URL.
+7. Set `RESEND_FROM_EMAIL` to an address on that verified domain. Set `CONTACT_TO_EMAIL` to the inbox that should receive new contact notifications. Set `NEXT_PUBLIC_SITE_URL` to your site's public URL.
 
 8. In [Resend Templates](https://resend.com/templates "Resend templates"), create **two** templates and **Publish** each.
 
@@ -176,7 +173,7 @@ If you run into issues during installation or setup:
 
 ## :wrench: Stats
 
-[![Stats for My portfolio](/.github/images/stats.svg "Stats for My portfolio")](https://pagespeed.web.dev/analysis?url=https://www.sanidhyy.name/ "Stats for My portfolio")
+[![Stats for My portfolio](/.github/images/stats.svg "Stats for My portfolio")](https://pagespeed.web.dev/analysis?url=https://www.sanidhyy.dev/ "Stats for My portfolio")
 
 ## :raised_hands: Contribute
 
