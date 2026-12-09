@@ -28,6 +28,10 @@ export const metadata: Metadata = {
     name: OWNER_NAME,
     url: EXTRA_LINKS.github,
   },
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL),
+  alternates: {
+    canonical: "/",
+  },
   keywords: [
     "reactjs",
     "nextjs",
@@ -50,10 +54,6 @@ export const metadata: Metadata = {
     "css",
   ],
   manifest: "/manifest.json",
-  other: {
-    "google-site-verification":
-      process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION_KEY!,
-  },
 };
 
 // root layout
