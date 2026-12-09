@@ -54,6 +54,8 @@ portfolio/
     |-- layout.tsx
     |-- manifest.json
     |-- page.tsx
+    |-- robots.ts
+    |-- sitemap.ts
   |- cache/
     |-- config.json
   |- components/
