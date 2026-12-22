@@ -83,7 +83,6 @@ portfolio/
   |- public/
   |- .env.example
   |- .env/.env.local
-  |- .eslintrc.json
   |- .gitignore
   |- environment.d.ts
   |- eslint.config.mjs
@@ -145,7 +144,7 @@ RECAPTCHA_MIN_SCORE="0.5"
 
 9. Create **new** [Google reCAPTCHA v3](https://www.google.com/recaptcha/admin/create "Google reCAPTCHA") project. Choose **Score based (v3)**, add your production domain(s) **and** `localhost`, then copy the **Site key** to `NEXT_PUBLIC_RECAPTCHA_SITE_KEY` and the **Secret key** to `RECAPTCHA_SECRET_KEY`.
 
-10. Open terminal in root directory. Run `npm install --legacy-peer-deps` or `pnpm install --legacy-peer-deps`.
+10. Open terminal in root directory. Run `npm install` or `pnpm install`.
 
 11. Now the app is fully configured :+1: and you can start it with `npm run dev` or `pnpm dev`.
 
@@ -188,30 +187,30 @@ Useful resources and libraries that are used in My Portfolio
 <!--- DEPENDENCIES_START --->
 - [@eslint/eslintrc](https://www.npmjs.com/package/@eslint/eslintrc): ^3.3.7
 - [@eslint/js](https://www.npmjs.com/package/@eslint/js): ^10.0.1
-- [@tailwindcss/postcss](https://www.npmjs.com/package/@tailwindcss/postcss): ^4.3.3
-- [@types/node](https://www.npmjs.com/package/@types/node): 26.3.0
-- [@types/react](https://www.npmjs.com/package/@types/react): 19.2.18
-- [@types/react-dom](https://www.npmjs.com/package/@types/react-dom): 19.2.4
+- [@tailwindcss/postcss](https://www.npmjs.com/package/@tailwindcss/postcss): ^4.3.5
+- [@types/node](https://www.npmjs.com/package/@types/node): 26.6.12
+- [@types/react](https://www.npmjs.com/package/@types/react): 19.3.4
+- [@types/react-dom](https://www.npmjs.com/package/@types/react-dom): 19.3.0
 - [@types/react-vertical-timeline-component](https://www.npmjs.com/package/@types/react-vertical-timeline-component): ^3.3.6
 - [@vercel/analytics](https://www.npmjs.com/package/@vercel/analytics): ^2.0.1
-- [@vercel/config](https://www.npmjs.com/package/@vercel/config): ^0.6.1
-- [@vercel/speed-insights](https://www.npmjs.com/package/@vercel/speed-insights): ^2.0.0
-- [baseline-browser-mapping](https://www.npmjs.com/package/baseline-browser-mapping): ^2.11.14
+- [@vercel/config](https://www.npmjs.com/package/@vercel/config): ^0.16.5
+- [@vercel/speed-insights](https://www.npmjs.com/package/@vercel/speed-insights): ^2.1.1
+- [baseline-browser-mapping](https://www.npmjs.com/package/baseline-browser-mapping): ^2.11.46
 - [clsx](https://www.npmjs.com/package/clsx): ^2.1.1
-- [eslint](https://www.npmjs.com/package/eslint): 10.9.1
-- [eslint-config-next](https://www.npmjs.com/package/eslint-config-next): 16.3.4
-- [framer-motion](https://www.npmjs.com/package/framer-motion): ^13.1.0
-- [next](https://www.npmjs.com/package/next): 16.3.4
-- [postcss](https://www.npmjs.com/package/postcss): 8.5.26
-- [react](https://www.npmjs.com/package/react): 19.2.8
-- [react-dom](https://www.npmjs.com/package/react-dom): 19.2.8
+- [eslint](https://www.npmjs.com/package/eslint): 10.17.0
+- [eslint-config-next](https://www.npmjs.com/package/eslint-config-next): 16.5.3
+- [framer-motion](https://www.npmjs.com/package/framer-motion): ^15.0.3
+- [next](https://www.npmjs.com/package/next): 16.5.3
+- [postcss](https://www.npmjs.com/package/postcss): 8.5.35
+- [react](https://www.npmjs.com/package/react): 19.3.1
+- [react-dom](https://www.npmjs.com/package/react-dom): 19.3.1
 - [react-google-recaptcha-v3](https://www.npmjs.com/package/react-google-recaptcha-v3): ^1.11.0
-- [react-hot-toast](https://www.npmjs.com/package/react-hot-toast): ^2.6.0
+- [react-hot-toast](https://www.npmjs.com/package/react-hot-toast): ^2.6.1
 - [react-icons](https://www.npmjs.com/package/react-icons): ^5.7.0
 - [react-intersection-observer](https://www.npmjs.com/package/react-intersection-observer): ^11.0.1
 - [react-vertical-timeline-component](https://www.npmjs.com/package/react-vertical-timeline-component): ^4.0.0
-- [resend](https://www.npmjs.com/package/resend): ^6.25.0
-- [tailwindcss](https://www.npmjs.com/package/tailwindcss): 4.3.3
+- [resend](https://www.npmjs.com/package/resend): ^6.50.1
+- [tailwindcss](https://www.npmjs.com/package/tailwindcss): 4.3.5
 - [typescript](https://www.npmjs.com/package/typescript): 6.0.3
 
 <!--- DEPENDENCIES_END --->
