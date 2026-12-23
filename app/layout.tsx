@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title: `${OWNER_NAME.split(" ")[0]} | Personal Portfolio`,
   description: `${
     OWNER_NAME.split(" ")[0]
-  } is a full-stack developer with 4 years of experience.`,
+  } is a full-stack developer with 5+ years of experience specializing in React, Next.js and modern web applications.`,
   authors: {
     name: OWNER_NAME,
     url: EXTRA_LINKS.github,
