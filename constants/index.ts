@@ -76,8 +76,8 @@ export const PROJECTS_DATA = [
   {
     title: "CarHub",
     description:
-      "A web app that is built using NextJS and enables users to quickly search and obtain information about cars.",
-    tags: ["React", "Next.js", "TypeScript", "Tailwind", "Headless UI"],
+      "A web app that is built using Next.js and enables users to quickly search and obtain information about cars.",
+    tags: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Headless UI"],
     imageUrl: carhubImg,
     projectUrl: "https://carhb.vercel.app/",
   },
@@ -123,7 +123,7 @@ export const SKILLS_DATA = [
   "Next.js",
   "Node.js",
   "Git",
-  "Tailwind",
+  "Tailwind CSS",
   "Shadcn UI",
   "Three.js",
   "Framer Motion",
