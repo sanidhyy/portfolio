@@ -5,8 +5,8 @@ import { LuGraduationCap } from "react-icons/lu";
 import { SiNextdotjs } from "react-icons/si";
 
 import carhubImg from "@/public/carhub.png";
-import realtorImg from "@/public/realtor.png";
-import ecommerceImg from "@/public/ecommerce.png";
+import companionAiImg from "@/public/companion-ai.png";
+import lingoImg from "@/public/lingo.png";
 
 // Navigation links
 export const LINKS = [
@@ -88,20 +88,34 @@ export const PROJECTS_DATA = [
     projectUrl: "https://carhb.vercel.app/",
   },
   {
-    title: "Realtor",
+    title: "Companion AI",
     description:
-      "Buy and rent homes for everyone. I was the front-end developer. It has features like filtering, sorting, and pagination.",
-    tags: ["React", "Chakra UI", "Next.js", "Framer Motion", "React Icons"],
-    imageUrl: realtorImg,
-    projectUrl: "https://real-estate-app-react.vercel.app/",
+      "AI-powered companions for authentic, personalized and engaging conversations.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "OpenAI",
+      "LangChain",
+      "Pinecone",
+      "Prisma",
+    ],
+    imageUrl: companionAiImg,
+    projectUrl: "https://aicompanion.netlify.app",
   },
   {
-    title: "ECommerce Store",
+    title: "Lingo",
     description:
-      "A NextJS-based eCommerce store that allows users to order different products. It supports real-time payments using Stripe.",
-    tags: ["React", "Next.js", "Sanity", "React Router", "Stripe"],
-    imageUrl: ecommerceImg,
-    projectUrl: "https://ecommerce-app-next.vercel.app/",
+      "An interactive language-learning platform with gamified lessons and progress tracking.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "Clerk",
+      "Stripe",
+    ],
+    imageUrl: lingoImg,
+    projectUrl: "https://lingo-clone.vercel.app",
   },
 ] as const;
 
