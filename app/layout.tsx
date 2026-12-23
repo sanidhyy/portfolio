@@ -20,10 +20,8 @@ export const viewport: Viewport = {
 
 // site metadata
 export const metadata: Metadata = {
-  title: `${OWNER_NAME.split(" ")[0]} | Personal Portfolio`,
-  description: `${
-    OWNER_NAME.split(" ")[0]
-  } is a full-stack developer with 5+ years of experience specializing in React, Next.js and modern web applications.`,
+  title: `${OWNER_NAME} | Full-Stack Developer`,
+  description: `${OWNER_NAME} is a full-stack developer with 5+ years of experience specializing in React, Next.js and modern web applications.`,
   authors: {
     name: OWNER_NAME,
     url: EXTRA_LINKS.github,
@@ -54,6 +52,14 @@ export const metadata: Metadata = {
     "css",
   ],
   manifest: "/manifest.json",
+  openGraph: {
+    type: "website",
+    siteName: OWNER_NAME,
+    url: "/",
+  },
+  twitter: {
+    card: "summary_large_image",
+  },
 };
 
 // root layout
