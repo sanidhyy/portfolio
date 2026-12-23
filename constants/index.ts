@@ -1,7 +1,5 @@
 import React from "react";
-import { CgWorkAlt } from "react-icons/cg";
-import { FaReact } from "react-icons/fa";
-import { LuGraduationCap } from "react-icons/lu";
+import { FaBriefcase } from "react-icons/fa";
 import { SiNextdotjs } from "react-icons/si";
 
 import carhubImg from "@/public/carhub.png";
@@ -48,32 +46,28 @@ export const EXTRA_LINKS = {
 // Data for work experience
 export const EXPERIENCES_DATA = [
   {
-    title: "Passed High School",
+    title: "JollySano",
+    role: "Full-Stack Developer",
     description:
-      "Completed my high school curriculum, gaining a solid foundation in various subjects and essential skills.",
-    icon: React.createElement(LuGraduationCap),
-    date: "2022",
-  },
-  {
-    title: "React.js Bootcamp",
-    description:
-      "Successfully completed an intensive 1-month React.js Developer Bootcamp. Acquired expertise in React components, state management with Redux, and interacting with RESTful APIs.",
-    icon: React.createElement(CgWorkAlt),
-    date: "2023",
-  },
-  {
-    title: "Freelancer React.js Developer",
-    description:
-      "Worked as a freelance React.js Developer, I have collaborated with various clients to create responsive and dynamic web applications.",
-    icon: React.createElement(FaReact),
-    date: "2023 - 2024",
+      "Worked on JollySano, an innovative platform designed to improve public awareness of diseases and their impact.",
+    icon: React.createElement(FaBriefcase),
+    date: "March 2024",
   },
   {
     title: "Jaro Dev Studio",
+    role: "Full-Stack Developer",
     description:
-      "Currently working as a Full-stack Next.js Developer, building responsive and dynamic web applications using Next.js, Tailwind CSS and OpenAI.",
+      "As a core member of the engineering team at Jaro.dev, I build and scale web applications for a diverse range of clients using Next.js.",
     icon: React.createElement(SiNextdotjs),
-    date: "2024 - present",
+    date: "December 2024",
+  },
+  {
+    title: "RewardBase",
+    role: "Lead Software Engineer",
+    description:
+      "Leading the development of RewardBase, a SaaS platform that drives user engagement and retention through customizable reward programs.",
+    icon: React.createElement(FaBriefcase),
+    date: "February 2026",
   },
 ] as const;
 

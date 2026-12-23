@@ -56,6 +56,9 @@ const Experience = () => {
               }}
             >
               <h3 className="font-semibold">{experience.title}</h3>
+              <p className="mt-1! text-sm! font-medium! text-gray-600 dark:text-white/60">
+                {experience.role}
+              </p>
 
               <p className="mt-1! font-normal! text-gray-700 dark:text-white/75">
                 {experience.description}
