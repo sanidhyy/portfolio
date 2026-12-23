@@ -53,10 +53,12 @@ portfolio/
     |-- globals.css
     |-- layout.tsx
     |-- manifest.json
+    |-- opengraph-image.alt.txt
     |-- opengraph-image.png
     |-- page.tsx
     |-- robots.ts
     |-- sitemap.ts
+    |-- twitter-image.alt.txt
     |-- twitter-image.png
   |- cache/
     |-- config.json
