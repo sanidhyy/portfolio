@@ -44,7 +44,6 @@
 Here is the folder structure of My Portfolio.
 
 <!--- FOLDER_STRUCTURE_START --->
-
 ```bash
 portfolio/
   |- app/
@@ -61,8 +60,6 @@ portfolio/
     |-- sitemap.ts
     |-- twitter-image.alt.txt
     |-- twitter-image.png
-  |- cache/
-    |-- config.json
   |- components/
     |-- about.tsx
     |-- contact.tsx
@@ -89,6 +86,7 @@ portfolio/
   |- .env.example
   |- .env/.env.local
   |- .gitignore
+  |- .prettierignore
   |- environment.d.ts
   |- eslint.config.mjs
   |- next.config.ts
@@ -96,10 +94,10 @@ portfolio/
   |- pnpm-lock.yaml
   |- pnpm-workspace.yaml
   |- postcss.config.js
+  |- prettier.config.mjs
   |- tsconfig.json
   |- vercel.ts
 ```
-
 <!--- FOLDER_STRUCTURE_END --->
 
 <br />
@@ -191,9 +189,9 @@ You might encounter some bugs while using this app. You are more than welcome to
 Useful resources and libraries that are used in My Portfolio
 
 <!--- DEPENDENCIES_START --->
-
 - [@eslint/eslintrc](https://www.npmjs.com/package/@eslint/eslintrc): ^3.3.7
 - [@eslint/js](https://www.npmjs.com/package/@eslint/js): ^10.0.1
+- [@ianvs/prettier-plugin-sort-imports](https://www.npmjs.com/package/@ianvs/prettier-plugin-sort-imports): ^4.7.1
 - [@tailwindcss/postcss](https://www.npmjs.com/package/@tailwindcss/postcss): ^4.3.5
 - [@types/node](https://www.npmjs.com/package/@types/node): 26.6.12
 - [@types/react](https://www.npmjs.com/package/@types/react): 19.3.4
@@ -204,11 +202,15 @@ Useful resources and libraries that are used in My Portfolio
 - [@vercel/speed-insights](https://www.npmjs.com/package/@vercel/speed-insights): ^2.1.1
 - [baseline-browser-mapping](https://www.npmjs.com/package/baseline-browser-mapping): ^2.11.46
 - [clsx](https://www.npmjs.com/package/clsx): ^2.1.1
-- [eslint](https://www.npmjs.com/package/eslint): 10.17.0
+- [eslint](https://www.npmjs.com/package/eslint): ^10.17.0
 - [eslint-config-next](https://www.npmjs.com/package/eslint-config-next): 16.5.3
+- [eslint-config-prettier](https://www.npmjs.com/package/eslint-config-prettier): ^10.2.0
+- [eslint-plugin-tailwindcss](https://www.npmjs.com/package/eslint-plugin-tailwindcss): ^4.4.0
 - [framer-motion](https://www.npmjs.com/package/framer-motion): ^15.0.3
 - [next](https://www.npmjs.com/package/next): 16.5.3
 - [postcss](https://www.npmjs.com/package/postcss): 8.5.35
+- [prettier](https://www.npmjs.com/package/prettier): ^3.10.3
+- [prettier-plugin-tailwindcss](https://www.npmjs.com/package/prettier-plugin-tailwindcss): ^0.8.1
 - [react](https://www.npmjs.com/package/react): 19.3.1
 - [react-dom](https://www.npmjs.com/package/react-dom): 19.3.1
 - [react-google-recaptcha-v3](https://www.npmjs.com/package/react-google-recaptcha-v3): ^1.11.0
