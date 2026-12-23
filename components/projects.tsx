@@ -42,7 +42,7 @@ const Project = ({
         opacity: opacityProgress,
       }}
       ref={projectRef}
-      className="group mb-3 sm:mb-8 last:mb-0"
+      className="group mb-3 sm:mb-8 last:mb-0 motion-reduce:transform-none! motion-reduce:opacity-100!"
     >
       <div className="bg-gray-100 max-w-2xl sm:group-even:pl-8 border border-black/5 overflow-hidden sm:pr-8 relative sm:h-80 rounded-lg hover:bg-gray-200 transition dark:bg-white/10 dark:hover:bg-white/20">
         <div className="pt-4 pb-7 px-5 sm:pl-10 sm:pr-2 sm:pt-10 sm:max-w-[50%] flex flex-col h-full sm:group-even:ml-72">
@@ -89,20 +89,20 @@ const Project = ({
             quality={95}
             className="absolute top-8 -right-40 w-113
             rounded-t-lg shadow-2xl group-even:right-[initial] 
-            group-even:-left-40 group-hover:-translate-x-3
-            group-hover:translate-y-3 group-hover:-rotate-2
+            group-even:-left-40 motion-safe:group-hover:-translate-x-3
+            motion-safe:group-hover:translate-y-3 motion-safe:group-hover:-rotate-2
 
-            group-focus/project:-translate-x-3
-            group-focus/project:translate-y-3 group-focus/project:-rotate-2
-            group-focus/project:group-even:translate-x-3
-            group-focus/project:group-even:translate-y-3 group-focus/project:group-even:rotate-2
+            motion-safe:group-focus/project:-translate-x-3
+            motion-safe:group-focus/project:translate-y-3 motion-safe:group-focus/project:-rotate-2
+            motion-safe:group-focus/project:group-even:translate-x-3
+            motion-safe:group-focus/project:group-even:translate-y-3 motion-safe:group-focus/project:group-even:rotate-2
             
-            group-focus/project:scale-[1.04]
+            motion-safe:group-focus/project:scale-[1.04]
             
-            group-hover:group-even:translate-x-3
-            group-hover:group-even:translate-y-3 group-hover:group-even:rotate-2
+            motion-safe:group-hover:group-even:translate-x-3
+            motion-safe:group-hover:group-even:translate-y-3 motion-safe:group-hover:group-even:rotate-2
             
-            group-hover:scale-[1.04] transition"
+            motion-safe:group-hover:scale-[1.04] transition"
           />
         </Link>
       </div>

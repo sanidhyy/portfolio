@@ -1,30 +1,16 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 
 import { SKILLS_DATA } from "@/constants";
 import { useSectionInView } from "@/lib/hooks";
 
 import SectionHeading from "./section-heading";
 
-// Define animation variants for the fade-in effect
-const fadeInAnimationVariants = {
-  initial: {
-    opacity: 0,
-    y: 100,
-  },
-  animate: (index: number) => ({
-    opacity: 1,
-    y: 0,
-    transition: {
-      delay: 0.05 * index, // Stagger the delay for each skill item
-    },
-  }),
-};
-
 const Skills = () => {
   // Use the custom hook to determine when this section is in view
   const { ref } = useSectionInView("Skills");
+  const shouldReduceMotion = useReducedMotion();
 
   return (
     <motion.section
@@ -39,13 +25,12 @@ const Skills = () => {
           <motion.li
             key={`skill-${i}`}
             className="bg-white borderBlack max-sm:text-sm rounded-md md:rounded-xl px-3.5 py-1.5 md:px-5 md:py-3 dark:bg-white/10 dark:text-white/80"
-            variants={fadeInAnimationVariants}
-            initial="initial"
-            whileInView="animate"
-            viewport={{
-              once: true,
-            }}
-            custom={i} // Assign a custom index for animation delay
+            initial={{ opacity: 0, y: 100 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={
+              shouldReduceMotion ? { duration: 0 } : { delay: 0.05 * i }
+            }
+            viewport={{ once: true }}
           >
             {skill}
           </motion.li>

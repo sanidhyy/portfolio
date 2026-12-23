@@ -2,7 +2,7 @@
 "use client";
 
 // Import necessary dependencies and components.
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 
 import { useSectionInView } from "@/lib/hooks";
 
@@ -12,6 +12,7 @@ import SectionHeading from "./section-heading";
 const About = () => {
   // Use the useSectionInView custom hook to track when the "About" section is in view.
   const { ref } = useSectionInView("About");
+  const shouldReduceMotion = useReducedMotion();
 
   // Return the About section, which uses framer-motion for animations.
   return (
@@ -20,7 +21,7 @@ const About = () => {
       id="about"
       initial={{ opacity: 0, y: 100 }}
       animate={{ opacity: 1, y: 0 }}
-      transition={{ delay: 0.175 }}
+      transition={shouldReduceMotion ? { duration: 0 } : { delay: 0.175 }}
       className="mb-28 max-w-180 text-center leading-8 sm:mb-40 scroll-mt-28"
     >
       {/* Display the section heading for "About me." */}

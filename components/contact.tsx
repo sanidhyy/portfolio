@@ -1,7 +1,7 @@
 // Import necessary dependencies and components.
 "use client"; // This comment indicates that this code should run on the client side in Next.js.
 
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import Link from "next/link";
 import { useState } from "react";
 import {
@@ -159,7 +159,7 @@ const ContactForm = () => {
       {/* Submit button with conditional rendering for loading state. */}
       <button
         type="submit"
-        className="group flex self-center items-center justify-center gap-2 h-12 w-32 bg-gray-900 text-white rounded-full outline-hidden transition-all focus:scale-110 hover:scale-110 active:scale-105 hover:bg-gray-950 disabled:scale-100 disabled:bg-gray-900/65 dark:bg-white/10 dark:disabled:bg-white/65"
+        className="group flex self-center items-center justify-center gap-2 h-12 w-32 bg-gray-900 text-white rounded-full outline-hidden transition-all motion-safe:focus:scale-110 motion-safe:hover:scale-110 motion-safe:active:scale-105 hover:bg-gray-950 disabled:scale-100 disabled:bg-gray-900/65 dark:bg-white/10 dark:disabled:bg-white/65"
         disabled={loading}
       >
         {loading ? (
@@ -167,7 +167,7 @@ const ContactForm = () => {
         ) : (
           <>
             Submit{" "}
-            <FaPaperPlane className="text-xs opacity-70 transition-all group-hover:translate-x-1 group-hover:-translate-y-1" />
+            <FaPaperPlane className="text-xs opacity-70 transition-all motion-safe:group-hover:translate-x-1 motion-safe:group-hover:-translate-y-1" />
           </>
         )}
       </button>
@@ -182,6 +182,8 @@ const ContactForm = () => {
 const Contact = () => {
   // Use the useSectionInView custom hook to track when the "Contact" section is in view.
   const { ref } = useSectionInView("Contact");
+  const shouldReduceMotion = useReducedMotion();
+
   const siteKey = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY;
 
   // Return the Contact section with animations and the contact form.
@@ -192,9 +194,7 @@ const Contact = () => {
       className="mb-20 sm:mb-28 text-center w-[min(100%,38rem)]"
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1 }}
-      transition={{
-        duration: 1,
-      }}
+      transition={{ duration: shouldReduceMotion ? 0 : 1 }}
       viewport={{
         once: true,
       }}
@@ -203,7 +203,10 @@ const Contact = () => {
 
       <p className="text-gray-700 -mt-6 dark:text-white/80">
         Please contact me directly at my{" "}
-        <Link className="underline" href={`mailto:${EXTRA_LINKS.email}`}>
+        <Link
+          className="underline hover:opacity-75"
+          href={`mailto:${EXTRA_LINKS.email}`}
+        >
           e-mail
         </Link>{" "}
         or through this form.

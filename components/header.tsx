@@ -2,7 +2,7 @@
 "use client"; // This comment indicates that this code should run on the client side in Next.js.
 
 import clsx from "clsx";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import Link from "next/link";
 
 import { LINKS } from "@/constants";
@@ -12,6 +12,7 @@ import { useActiveSectionContext } from "@/context/active-section-context";
 const Header = () => {
   const { activeSection, setActiveSection, setTimeOfLastClick } =
     useActiveSectionContext();
+  const shouldReduceMotion = useReducedMotion();
 
   return (
     <header className="z-999 relative">
@@ -19,6 +20,7 @@ const Header = () => {
       <motion.div
         initial={{ y: -100, x: "-50%", opacity: 0 }}
         animate={{ y: 0, x: "-50%", opacity: 1 }}
+        transition={shouldReduceMotion ? { duration: 0 } : undefined}
         className="fixed top-0 left-1/2 h-18 w-full rounded-none border border-white/40 bg-white/80 shadow-lg shadow-black/3 backdrop-blur-[0.5rem] sm:top-6 sm:h-13 sm:w-xl sm:rounded-full dark:bg-gray-950/75 dark:border-black/40"
       />
 
@@ -30,6 +32,7 @@ const Header = () => {
               key={link.hash}
               initial={{ opacity: 0, y: -100 }}
               animate={{ opacity: 1, y: 0 }}
+              transition={shouldReduceMotion ? { duration: 0 } : undefined}
             >
               <Link
                 className={clsx(
@@ -55,11 +58,15 @@ const Header = () => {
                   // Visual indicator for the active section.
                   <motion.span
                     layoutId="activeSection"
-                    transition={{
-                      type: "spring",
-                      stiffness: 300,
-                      damping: 30,
-                    }}
+                    transition={
+                      shouldReduceMotion
+                        ? { duration: 0 }
+                        : {
+                            type: "spring",
+                            stiffness: 300,
+                            damping: 30,
+                          }
+                    }
                     className="bg-gray-200/50 rounded-full absolute inset-0 -z-10 dark:bg-gray-800"
                   />
                 )}

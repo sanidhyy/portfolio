@@ -1,5 +1,6 @@
 // Import necessary modules and types
 "use client";
+import { MotionConfig } from "framer-motion";
 import { createContext, useContext, useEffect, useState } from "react";
 
 // Define the available themes
@@ -64,7 +65,7 @@ const ThemeContextProvider = ({ children }: ThemeContextProviderProps) => {
         toggleTheme,
       }}
     >
-      {children}
+      <MotionConfig reducedMotion="user">{children}</MotionConfig>
     </ThemeContext.Provider>
   );
 };
@@ -75,7 +76,7 @@ export const useThemeContext = () => {
 
   if (context === null) {
     throw new Error(
-      "useThemeContext must be used within a ThemeContextProvider"
+      "useThemeContext must be used within a ThemeContextProvider",
     );
   }
 
