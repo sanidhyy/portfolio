@@ -28,27 +28,30 @@ const About = () => {
 
       {/* Display a paragraph with information about the user's background and interests. */}
       <p className="mb-3">
-        After passing out my <b className="font-medium">High School</b>, I
-        decided to pursue my passion for programming. I enrolled in a coding
-        bootcamp and learned{" "}
-        <b className="font-medium">full-stack web development</b>.{" "}
-        <i className="italic">My favorite part of programming</i> is the
-        problem-solving aspect. I <u className="underline">love</u> the feeling
-        of finally figuring out a solution to a problem. My core stack is{" "}
-        <b className="font-medium">React, Next.js, Node.js, and MySQL</b>. I am
-        also familiar with TypeScript and Prisma. I am always looking to learn
-        new technologies. I am currently looking for a{" "}
-        <b className="font-medium">full-time position</b> as a software
-        developer.
+        I&apos;m a self-taught{" "}
+        <b className="font-medium">full-stack developer</b>{" "}
+        <u className="underline">passionate</u> about building modern, scalable
+        web applications. I enjoy working across the entire development
+        lifecycle, from designing intuitive user interfaces to building reliable
+        backend systems.{" "}
+        <i className="italic">My favorite part of programming</i> is solving
+        complex problems and finding practical solutions. My core stack includes{" "}
+        <b className="font-medium">
+          React, Next.js, TypeScript, Node.js, and PostgreSQL
+        </b>
+        . I&apos;m always exploring new technologies and looking for ways to
+        improve my craft.
       </p>
 
-      {/* Display another paragraph about the user's interests and hobbies. */}
       <p>
-        <i className="italic">When I'm not coding</i>, I enjoy playing video
-        games, watching movies, and reading novels. I also enjoy{" "}
-        <b className="font-medium">learning new things</b>. I am currently
-        learning about <b className="font-medium">astronomy and psychology</b>.
-        I'm also learning how to build and program robots.
+        <i className="italic">When I&apos;m not coding</i>, I enjoy playing
+        video games, watching movies, and{" "}
+        <b className="font-medium">tinkering</b> with hardware and software.
+        I&apos;m also <u className="underline">passionate</u> about{" "}
+        <b className="font-medium">
+          Linux, self-hosting, and open-source software
+        </b>
+        , and enjoy experimenting with new technologies.
       </p>
     </motion.section>
   );
