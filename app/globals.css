@@ -19,10 +19,6 @@
 
 /* reduce motion according to user preference */
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto !important;
-  }
-
   *,
   *::before,
   *::after {

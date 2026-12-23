@@ -81,7 +81,7 @@ const Project = ({
           target="_blank"
           rel="noreferrer noopener"
           aria-label={`Visit ${title}`}
-          className="group/project hidden sm:block"
+          className="group/project hidden sm:block focus:outline-none!"
         >
           <Image
             src={imageUrl}
@@ -91,6 +91,10 @@ const Project = ({
             rounded-t-lg shadow-2xl group-even:right-[initial] 
             group-even:-left-40 motion-safe:group-hover:-translate-x-3
             motion-safe:group-hover:translate-y-3 motion-safe:group-hover:-rotate-2
+
+            group-focus-visible/project:outline-2
+          group-focus-visible/project:outline-blue-500
+            group-focus-visible/project:-outline-offset-2
 
             motion-safe:group-focus/project:-translate-x-3
             motion-safe:group-focus/project:translate-y-3 motion-safe:group-focus/project:-rotate-2
