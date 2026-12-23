@@ -99,7 +99,13 @@ const verifyRecaptcha = async (
 export async function POST(request: Request) {
   let payload: ContactRequestBody;
   try {
-    payload = (await request.json()) as ContactRequestBody;
+    const body: unknown = await request.json();
+
+    if (!body || typeof body !== "object" || Array.isArray(body)) {
+      throw new Error("Invalid request body.");
+    }
+
+    payload = body as ContactRequestBody;
   } catch {
     return NextResponse.json({ error: "Invalid request." }, { status: 400 });
   }
