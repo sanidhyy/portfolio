@@ -5,7 +5,7 @@ import { EXTRA_LINKS, OWNER_NAME } from "@/constants";
 // Define the Footer component.
 const Footer = () => {
   return (
-    <footer className="mb-10 px-4 text-center text-gray-500">
+    <footer className="mb-10 px-4 text-center dark:text-gray-400 text-gray-600">
       <small className="mb-2 block text-xs">
         {/* Display the copyright notice with dynamic years and owner name. */}
         &copy; {new Date().getFullYear()} <b>{OWNER_NAME.split(" ")[0]}</b> |
@@ -23,8 +23,8 @@ const Footer = () => {
       <p className="text-xs">
         {/* Provide information about the website and the technologies used. */}
         <b className="font-semibold">About this website:</b> built with React
-        &amp; Next.js (App Router and Server Actions), Typescript, Tailwind CSS,
-        Framer Motion, Resend, React Toaster, React Vertical Timeline &amp;
+        &amp; Next.js (App Router and Route Handlers), TypeScript, Tailwind CSS,
+        Framer Motion, Resend, React Hot Toast, React Vertical Timeline &amp;
         Vercel Hosting.
       </p>
     </footer>

@@ -31,7 +31,7 @@
     {
       "src": "icons/maskable.png",
       "sizes": "640x640",
-      "type": "image/x-icon",
+      "type": "image/png",
       "purpose": "maskable"
     }
   ]
