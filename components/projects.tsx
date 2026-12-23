@@ -81,13 +81,13 @@ const Project = ({
           target="_blank"
           rel="noreferrer noopener"
           title={`Visit Project: ${title}`}
-          className="group/project"
+          className="group/project hidden sm:block"
         >
           <Image
             src={imageUrl}
             alt={title}
             quality={95}
-            className="absolute hidden sm:block top-8 -right-40 w-113
+            className="absolute top-8 -right-40 w-113
             rounded-t-lg shadow-2xl group-even:right-[initial] 
             group-even:-left-40 group-hover:-translate-x-3
             group-hover:translate-y-3 group-hover:-rotate-2
