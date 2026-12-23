@@ -101,11 +101,11 @@ const ContactForm = () => {
   return (
     <form
       className="mt-10 flex flex-col dark:text-black"
-      autoComplete="off"
-      autoCapitalize="off"
       onSubmit={handleSubmit}
     >
-      {/* Input fields for name, email, and message. */}
+      <label htmlFor="name" className="sr-only">
+        Your name
+      </label>
       <input
         type="text"
         name="name"
@@ -117,10 +117,12 @@ const ContactForm = () => {
         className="h-14 rounded-lg px-4 borderBlack disabled:opacity-75 disabled:cursor-not-allowed dark:bg-white/80 dark:focus:bg-white transition-all dark:outline-hidden"
         required
         maxLength={200}
-        autoComplete="off"
-        autoCapitalize="off"
+        autoComplete="name"
       />
 
+      <label htmlFor="email" className="sr-only">
+        Your email
+      </label>
       <input
         type="email"
         name="email"
@@ -132,10 +134,13 @@ const ContactForm = () => {
         className="h-14 rounded-lg my-4 px-4 borderBlack disabled:opacity-75 disabled:cursor-not-allowed dark:bg-white/80 dark:focus:bg-white transition-all dark:outline-hidden"
         required
         maxLength={100}
-        autoComplete="off"
         autoCapitalize="off"
+        autoComplete="email"
       />
 
+      <label htmlFor="message" className="sr-only">
+        Your message
+      </label>
       <textarea
         className="h-52 rounded-lg mb-4 borderBlack disabled:opacity-75 disabled:cursor-not-allowed p-4 dark:bg-white/80 dark:focus:bg-white transition-all dark:outline-hidden"
         name="message"
@@ -148,6 +153,7 @@ const ContactForm = () => {
         rows={10}
         required
         maxLength={500}
+        autoComplete="off"
       />
 
       {/* Submit button with conditional rendering for loading state. */}
@@ -165,7 +171,7 @@ const ContactForm = () => {
           </>
         )}
       </button>
-      <p className="mt-3 text-xs text-gray-500 dark:text-white/40">
+      <p className="mt-3 text-xs text-gray-500 dark:text-white/60">
         This site is protected by reCAPTCHA.
       </p>
     </form>
