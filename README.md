@@ -53,9 +53,11 @@ portfolio/
     |-- globals.css
     |-- layout.tsx
     |-- manifest.json
+    |-- opengraph-image.png
     |-- page.tsx
     |-- robots.ts
     |-- sitemap.ts
+    |-- twitter-image.png
   |- cache/
     |-- config.json
   |- components/
