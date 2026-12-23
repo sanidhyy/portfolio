@@ -4,7 +4,6 @@ const nextConfig: NextConfig = {
   agentRules: false,
   devIndicators: false,
   images: {
-    unoptimized: true,
     qualities: [75, 95],
   },
   experimental: {
