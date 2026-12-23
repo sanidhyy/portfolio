@@ -109,7 +109,7 @@ const Intro = () => {
             href={EXTRA_LINKS.linkedin}
             target='_blank'
             rel='noopener noreferrer'
-            className='motion-safe:focus:scale-1.1 motion-safe:hover:scale-1.1 flex items-center gap-2 rounded-full borderBlack bg-white p-4 text-gray-700 outline-hidden transition motion-safe:active:scale-95 motion-reduce:hover:opacity-75 motion-reduce:focus:opacity-75 dark:bg-white/10 dark:text-white/60'
+            className='flex items-center gap-2 rounded-full borderBlack bg-white p-4 text-gray-700 outline-hidden transition motion-safe:hover:scale-110 motion-safe:focus:scale-110 motion-safe:active:scale-95 motion-reduce:hover:opacity-75 motion-reduce:focus:opacity-75 dark:bg-white/10 dark:text-white/60'
             aria-label='Linkedin'
             title='Linkedin'
           >
@@ -120,7 +120,7 @@ const Intro = () => {
             href={EXTRA_LINKS.github}
             target='_blank'
             rel='noopener noreferrer'
-            className='motion-safe:focus:scale-1.1 motion-safe:hover:scale-1.1 flex items-center gap-2 rounded-full borderBlack bg-white p-4 text-[1.35rem] text-gray-700 outline-hidden transition motion-safe:active:scale-95 motion-reduce:hover:opacity-75 dark:bg-white/10 dark:text-white/60'
+            className='flex items-center gap-2 rounded-full borderBlack bg-white p-4 text-[1.35rem] text-gray-700 outline-hidden transition motion-safe:hover:scale-110 motion-safe:focus:scale-110 motion-safe:active:scale-95 motion-reduce:hover:opacity-75 dark:bg-white/10 dark:text-white/60'
             aria-label='GitHub'
             title='GitHub'
           >

@@ -74,7 +74,7 @@ const Project = ({ title, description, tags, imageUrl, projectUrl }: ProjectProp
             src={imageUrl}
             alt={title}
             quality={95}
-            className='motion-safe:group-focus/project:scale-1.04 motion-safe:group-hover:scale-1.04 absolute top-8 -right-40 w-113 rounded-t-lg shadow-2xl transition group-even:right-[initial] group-even:-left-40 group-focus-visible/project:outline-2 group-focus-visible/project:-outline-offset-2 group-focus-visible/project:outline-blue-500 motion-safe:group-hover:-translate-x-3 motion-safe:group-hover:translate-y-3 motion-safe:group-hover:-rotate-2 motion-safe:group-hover:group-even:translate-3 motion-safe:group-hover:group-even:rotate-2 motion-safe:group-focus/project:-translate-x-3 motion-safe:group-focus/project:translate-y-3 motion-safe:group-focus/project:-rotate-2 motion-safe:group-focus/project:group-even:translate-3 motion-safe:group-focus/project:group-even:rotate-2'
+            className='absolute top-8 -right-40 w-113 rounded-t-lg shadow-2xl transition group-even:right-[initial] group-even:-left-40 group-focus-visible/project:outline-2 group-focus-visible/project:-outline-offset-2 group-focus-visible/project:outline-blue-500 motion-safe:group-hover:-translate-x-3 motion-safe:group-hover:translate-y-3 motion-safe:group-hover:scale-104 motion-safe:group-hover:-rotate-2 motion-safe:group-hover:group-even:translate-3 motion-safe:group-hover:group-even:rotate-2 motion-safe:group-focus/project:-translate-x-3 motion-safe:group-focus/project:translate-y-3 motion-safe:group-focus/project:scale-104 motion-safe:group-focus/project:-rotate-2 motion-safe:group-focus/project:group-even:translate-3 motion-safe:group-focus/project:group-even:rotate-2'
           />
         </Link>
       </div>
