@@ -51,7 +51,7 @@ const Project = ({
 
             <Link
               href={projectUrl}
-              title={`Visit Project: ${title}`}
+              aria-label={`Visit ${title}`}
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm font-medium underline underline-offset-4 sm:hidden"
@@ -80,7 +80,7 @@ const Project = ({
           href={projectUrl}
           target="_blank"
           rel="noreferrer noopener"
-          title={`Visit Project: ${title}`}
+          aria-label={`Visit ${title}`}
           className="group/project hidden sm:block"
         >
           <Image

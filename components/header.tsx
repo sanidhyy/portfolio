@@ -45,6 +45,9 @@ const Header = () => {
                   setActiveSection(link.name);
                   setTimeOfLastClick(Date.now());
                 }}
+                aria-current={
+                  activeSection === link.name ? "location" : undefined
+                }
               >
                 {link.name}
 
