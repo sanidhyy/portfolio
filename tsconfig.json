@@ -7,7 +7,6 @@
     "strict": true,
     "forceConsistentCasingInFileNames": true,
     "noEmit": true,
-    "esModuleInterop": true,
     "noUncheckedSideEffectImports": false,
     "module": "esnext",
     "moduleResolution": "bundler",

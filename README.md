@@ -2,16 +2,16 @@
 
 # A Modern UI/UX Portfolio using Next.JS
 
-![A Modern UI/UX Portfolio using Next.JS](/.github/images/img_main.png "A Modern UI/UX Portfolio using Next.JS")
+![A Modern UI/UX Portfolio using Next.JS](/.github/images/img_main.png 'A Modern UI/UX Portfolio using Next.JS')
 
-[![Ask Me Anything!](https://flat.badgen.net/static/Ask%20me/anything?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy "Ask Me Anything!")
-[![GitHub license](https://flat.badgen.net/github/license/sanidhyy/portfolio?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/portfolio/blob/main/LICENSE "GitHub license")
-[![Maintenance](https://flat.badgen.net/static/Maintained/yes?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/portfolio/commits/main "Maintenance")
-[![GitHub branches](https://flat.badgen.net/github/branches/sanidhyy/portfolio?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/portfolio/branches "GitHub branches")
-[![Github commits](https://flat.badgen.net/github/commits/sanidhyy/portfolio?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/portfolio/commits "Github commits")
-[![GitHub issues](https://flat.badgen.net/github/issues/sanidhyy/portfolio?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/portfolio/issues "GitHub issues")
-[![GitHub pull requests](https://flat.badgen.net/github/prs/sanidhyy/portfolio?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/portfolio/pulls "GitHub pull requests")
-[![Vercel status](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.sanidhyy.dev/ "Vercel status")
+[![Ask Me Anything!](https://flat.badgen.net/static/Ask%20me/anything?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy 'Ask Me Anything!')
+[![GitHub license](https://flat.badgen.net/github/license/sanidhyy/portfolio?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/portfolio/blob/main/LICENSE 'GitHub license')
+[![Maintenance](https://flat.badgen.net/static/Maintained/yes?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/portfolio/commits/main 'Maintenance')
+[![GitHub branches](https://flat.badgen.net/github/branches/sanidhyy/portfolio?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/portfolio/branches 'GitHub branches')
+[![Github commits](https://flat.badgen.net/github/commits/sanidhyy/portfolio?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/portfolio/commits 'Github commits')
+[![GitHub issues](https://flat.badgen.net/github/issues/sanidhyy/portfolio?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/portfolio/issues 'GitHub issues')
+[![GitHub pull requests](https://flat.badgen.net/github/prs/sanidhyy/portfolio?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/portfolio/pulls 'GitHub pull requests')
+[![Vercel status](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.sanidhyy.dev/ 'Vercel status')
 
 <!-- Table of Contents -->
 <details>
@@ -44,6 +44,7 @@
 Here is the folder structure of My Portfolio.
 
 <!--- FOLDER_STRUCTURE_START --->
+
 ```bash
 portfolio/
   |- app/
@@ -98,6 +99,7 @@ portfolio/
   |- tsconfig.json
   |- vercel.ts
 ```
+
 <!--- FOLDER_STRUCTURE_END --->
 
 <br />
@@ -128,13 +130,13 @@ RECAPTCHA_MIN_SCORE="0.5"
 
 ```
 
-5. Create an account at [Resend](https://resend.com "Resend") and [add + verify a sending domain](https://resend.com/domains "Resend domains").
+5. Create an account at [Resend](https://resend.com 'Resend') and [add + verify a sending domain](https://resend.com/domains 'Resend domains').
 
-6. Create an API key at [Resend API Keys](https://resend.com/api-keys "Resend API keys") with **Sending access**. Copy it to `RESEND_API_KEY`.
+6. Create an API key at [Resend API Keys](https://resend.com/api-keys 'Resend API keys') with **Sending access**. Copy it to `RESEND_API_KEY`.
 
 7. Set `RESEND_FROM_EMAIL` to an address on that verified domain. Set `CONTACT_TO_EMAIL` to the inbox that should receive new contact notifications. Set `NEXT_PUBLIC_SITE_URL` to your site's public URL.
 
-8. In [Resend Templates](https://resend.com/templates "Resend templates"), create **two** templates and **Publish** each.
+8. In [Resend Templates](https://resend.com/templates 'Resend templates'), create **two** templates and **Publish** each.
 
    **Template 1 — thank you to the user**
    - Name: `contact-thank-you`
@@ -146,7 +148,7 @@ RECAPTCHA_MIN_SCORE="0.5"
 
    Copy each template's alias into `RESEND_TEMPLATE_CONTACT_USER` and `RESEND_TEMPLATE_CONTACT_ADMIN`.
 
-9. Create **new** [Google reCAPTCHA v3](https://www.google.com/recaptcha/admin/create "Google reCAPTCHA") project. Choose **Score based (v3)**, add your production domain(s) **and** `localhost`, then copy the **Site key** to `NEXT_PUBLIC_RECAPTCHA_SITE_KEY` and the **Secret key** to `RECAPTCHA_SECRET_KEY`.
+9. Create **new** [Google reCAPTCHA v3](https://www.google.com/recaptcha/admin/create 'Google reCAPTCHA') project. Choose **Score based (v3)**, add your production domain(s) **and** `localhost`, then copy the **Site key** to `NEXT_PUBLIC_RECAPTCHA_SITE_KEY` and the **Secret key** to `RECAPTCHA_SECRET_KEY`.
 
 10. Open terminal in root directory. Run `npm install` or `pnpm install`.
 
@@ -164,21 +166,21 @@ If you run into issues during installation or setup:
 
 ## :camera: Screenshots:
 
-![Modern UI/UX using Tailwind CSS](/.github/images/img1.png "Modern UI/UX using Tailwind CSS")
+![Modern UI/UX using Tailwind CSS](/.github/images/img1.png 'Modern UI/UX using Tailwind CSS')
 
-![Showcase Projects](/.github/images/img2.png "Showcase Projects")
+![Showcase Projects](/.github/images/img2.png 'Showcase Projects')
 
-![Tell about your Experiences](/.github/images/img3.png "Tell about your Experiences")
+![Tell about your Experiences](/.github/images/img3.png 'Tell about your Experiences')
 
-![Working Contact Form](/.github/images/img4.png "Working Contact Form")
+![Working Contact Form](/.github/images/img4.png 'Working Contact Form')
 
 ## :gear: Tech Stack
 
-[![React.js](https://skillicons.dev/icons?i=react "React.js")](https://react.dev/ "React.js") [![Next.js](https://skillicons.dev/icons?i=next "Next.js")](https://nextjs.org/ "Next.js") [![Typescript](https://skillicons.dev/icons?i=ts "Typescript")](https://www.typescriptlang.org/ "Typescript") [![Tailwind CSS](https://skillicons.dev/icons?i=tailwind "Tailwind CSS")](https://tailwindcss.com/ "Tailwind CSS") [![Vercel](https://skillicons.dev/icons?i=vercel "Vercel")](https://vercel.app/ "Vercel")
+[![React.js](https://skillicons.dev/icons?i=react 'React.js')](https://react.dev/ 'React.js') [![Next.js](https://skillicons.dev/icons?i=next 'Next.js')](https://nextjs.org/ 'Next.js') [![Typescript](https://skillicons.dev/icons?i=ts 'Typescript')](https://www.typescriptlang.org/ 'Typescript') [![Tailwind CSS](https://skillicons.dev/icons?i=tailwind 'Tailwind CSS')](https://tailwindcss.com/ 'Tailwind CSS') [![Vercel](https://skillicons.dev/icons?i=vercel 'Vercel')](https://vercel.app/ 'Vercel')
 
 ## :wrench: Stats
 
-[![Stats for My portfolio](/.github/images/stats.svg "Stats for My portfolio")](https://pagespeed.web.dev/analysis?url=https://www.sanidhyy.dev/ "Stats for My portfolio")
+[![Stats for My portfolio](/.github/images/stats.svg 'Stats for My portfolio')](https://pagespeed.web.dev/analysis?url=https://www.sanidhyy.dev/ 'Stats for My portfolio')
 
 ## :raised_hands: Contribute
 
@@ -189,6 +191,7 @@ You might encounter some bugs while using this app. You are more than welcome to
 Useful resources and libraries that are used in My Portfolio
 
 <!--- DEPENDENCIES_START --->
+
 - [@eslint/eslintrc](https://www.npmjs.com/package/@eslint/eslintrc): ^3.3.7
 - [@eslint/js](https://www.npmjs.com/package/@eslint/js): ^10.0.1
 - [@tailwindcss/postcss](https://www.npmjs.com/package/@tailwindcss/postcss): ^4.3.5
@@ -221,12 +224,12 @@ Useful resources and libraries that are used in My Portfolio
 
 ## :coffee: Buy Me a Coffee
 
-[<img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" width="200" />](https://www.buymeacoffee.com/sanidhy "Buy me a Coffee")
+[<img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" width="200" />](https://www.buymeacoffee.com/sanidhy 'Buy me a Coffee')
 
 ## :rocket: Follow Me
 
-[![Follow Me](https://img.shields.io/github/followers/sanidhyy?style=social&label=Follow&maxAge=2592000)](https://github.com/sanidhyy "Follow Me")
-[![Tweet about this project](https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Fx.com%2F_sanidhyy)](https://x.com/intent/tweet?text=Check+out+this+amazing+app:&url=https%3A%2F%2Fgithub.com%2Fsanidhyy%portfolio "Tweet about this project")
+[![Follow Me](https://img.shields.io/github/followers/sanidhyy?style=social&label=Follow&maxAge=2592000)](https://github.com/sanidhyy 'Follow Me')
+[![Tweet about this project](https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Fx.com%2F_sanidhyy)](https://x.com/intent/tweet?text=Check+out+this+amazing+app:&url=https%3A%2F%2Fgithub.com%2Fsanidhyy%portfolio 'Tweet about this project')
 
 ## :books: Learn More
 

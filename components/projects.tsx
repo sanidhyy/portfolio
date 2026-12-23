@@ -1,37 +1,26 @@
-// Import necessary dependencies and components.
-"use client"; // This comment indicates that this code should run on the client side in Next.js.
+'use client';
 
-import { useRef } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
-import Image from "next/image";
-import Link from "next/link";
+import { useRef } from 'react';
+import Image from 'next/image';
+import Link from 'next/link';
 
-import { PROJECTS_DATA } from "@/constants";
-import { useSectionInView } from "@/lib/hooks";
+import { motion, useScroll, useTransform } from 'framer-motion';
 
-import SectionHeading from "./section-heading";
+import { PROJECTS_DATA } from '@/constants';
+import { useSectionInView } from '@/lib/hooks';
 
-// Define the ProjectProps type based on the PROJECTS_DATA structure.
+import SectionHeading from './section-heading';
+
 type ProjectProps = (typeof PROJECTS_DATA)[number];
 
-// Define the Project component for displaying individual projects.
-const Project = ({
-  title,
-  description,
-  tags,
-  imageUrl,
-  projectUrl,
-}: ProjectProps) => {
-  // Create a reference for the project element.
+const Project = ({ title, description, tags, imageUrl, projectUrl }: ProjectProps) => {
   const projectRef = useRef<HTMLElement>(null);
 
-  // Use the useScroll hook to track scroll progress for animations.
   const { scrollYProgress } = useScroll({
     target: projectRef,
-    offset: ["0 1", "1.33 1"],
+    offset: ['0 1', '1.33 1'],
   });
 
-  // Define animations based on scroll progress.
   const scaleProgress = useTransform(scrollYProgress, [0, 1], [0.8, 1]);
   const opacityProgress = useTransform(scrollYProgress, [0, 1], [0.6, 1]);
 
@@ -42,33 +31,31 @@ const Project = ({
         opacity: opacityProgress,
       }}
       ref={projectRef}
-      className="group mb-3 sm:mb-8 last:mb-0 motion-reduce:transform-none! motion-reduce:opacity-100!"
+      className='group mb-3 last:mb-0 motion-reduce:transform-none! motion-reduce:opacity-100! sm:mb-8'
     >
-      <div className="bg-gray-100 max-w-2xl sm:group-even:pl-8 border border-black/5 overflow-hidden sm:pr-8 relative sm:h-80 rounded-lg hover:bg-gray-200 transition dark:bg-white/10 dark:hover:bg-white/20">
-        <div className="pt-4 pb-7 px-5 sm:pl-10 sm:pr-2 sm:pt-10 sm:max-w-[50%] flex flex-col h-full sm:group-even:ml-72">
-          <div className="flex items-center justify-between gap-2">
-            <h3 className="text-2xl font-semibold">{title}</h3>
+      <div className='relative max-w-2xl overflow-hidden rounded-lg border border-black/5 bg-gray-100 transition hover:bg-gray-200 sm:h-80 sm:pr-8 sm:group-even:pl-8 dark:bg-white/10 dark:hover:bg-white/20'>
+        <div className='flex h-full flex-col px-5 pt-4 pb-7 sm:max-w-[50%] sm:pt-10 sm:pr-2 sm:pl-10 sm:group-even:ml-72'>
+          <div className='flex items-center justify-between gap-2'>
+            <h3 className='text-2xl font-semibold'>{title}</h3>
 
             <Link
               href={projectUrl}
               aria-label={`Visit ${title}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm font-medium underline underline-offset-4 sm:hidden"
+              target='_blank'
+              rel='noopener noreferrer'
+              className='text-sm font-medium underline underline-offset-4 sm:hidden'
             >
               Visit &#8599;
             </Link>
           </div>
 
-          <p className="mt-2 leading-relaxed text-gray-700 dark:text-white/70">
-            {description}
-          </p>
+          <p className='mt-2 leading-relaxed text-gray-700 dark:text-white/70'>{description}</p>
 
-          <ul className="flex flex-wrap mt-4 gap-2 sm:mt-auto">
+          <ul className='mt-4 flex flex-wrap gap-2 sm:mt-auto'>
             {tags.map((tag, i) => (
               <li
                 key={`${title}-tags-${i}`}
-                className="bg-black/70 px-3 py-1 text-[0.7rem] uppercase tracking-wider text-white rounded-full dark:text-white/70"
+                className='rounded-full bg-black/70 px-3 py-1 text-[0.7rem] tracking-wider text-white uppercase dark:text-white/70'
               >
                 {tag}
               </li>
@@ -78,35 +65,16 @@ const Project = ({
 
         <Link
           href={projectUrl}
-          target="_blank"
-          rel="noreferrer noopener"
+          target='_blank'
+          rel='noreferrer noopener'
           aria-label={`Visit ${title}`}
-          className="group/project hidden sm:block focus:outline-none!"
+          className='group/project hidden focus:outline-none! sm:block'
         >
           <Image
             src={imageUrl}
             alt={title}
             quality={95}
-            className="absolute top-8 -right-40 w-113
-            rounded-t-lg shadow-2xl group-even:right-[initial] 
-            group-even:-left-40 motion-safe:group-hover:-translate-x-3
-            motion-safe:group-hover:translate-y-3 motion-safe:group-hover:-rotate-2
-
-            group-focus-visible/project:outline-2
-          group-focus-visible/project:outline-blue-500
-            group-focus-visible/project:-outline-offset-2
-
-            motion-safe:group-focus/project:-translate-x-3
-            motion-safe:group-focus/project:translate-y-3 motion-safe:group-focus/project:-rotate-2
-            motion-safe:group-focus/project:group-even:translate-x-3
-            motion-safe:group-focus/project:group-even:translate-y-3 motion-safe:group-focus/project:group-even:rotate-2
-            
-            motion-safe:group-focus/project:scale-[1.04]
-            
-            motion-safe:group-hover:group-even:translate-x-3
-            motion-safe:group-hover:group-even:translate-y-3 motion-safe:group-hover:group-even:rotate-2
-            
-            motion-safe:group-hover:scale-[1.04] transition"
+            className='motion-safe:group-focus/project:scale-1.04 motion-safe:group-hover:scale-1.04 absolute top-8 -right-40 w-113 rounded-t-lg shadow-2xl transition group-even:right-[initial] group-even:-left-40 group-focus-visible/project:outline-2 group-focus-visible/project:-outline-offset-2 group-focus-visible/project:outline-blue-500 motion-safe:group-hover:-translate-x-3 motion-safe:group-hover:translate-y-3 motion-safe:group-hover:-rotate-2 motion-safe:group-hover:group-even:translate-3 motion-safe:group-hover:group-even:rotate-2 motion-safe:group-focus/project:-translate-x-3 motion-safe:group-focus/project:translate-y-3 motion-safe:group-focus/project:-rotate-2 motion-safe:group-focus/project:group-even:translate-3 motion-safe:group-focus/project:group-even:rotate-2'
           />
         </Link>
       </div>
@@ -114,13 +82,11 @@ const Project = ({
   );
 };
 
-// Define the Projects component to display a list of projects.
 const Projects = () => {
-  // Use the 'useSectionInView' hook to track section visibility.
-  const { ref } = useSectionInView("Projects", 0.5);
+  const { ref } = useSectionInView('Projects', 0.5);
 
   return (
-    <section ref={ref} id="projects" className="scroll-mt-28 mb-28">
+    <section ref={ref} id='projects' className='mb-28 scroll-mt-28'>
       <SectionHeading>My projects</SectionHeading>
       <div>
         {PROJECTS_DATA.map((project, i) => (
