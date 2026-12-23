@@ -79,7 +79,7 @@ export const PROJECTS_DATA = [
       "A web app that is built using Next.js and enables users to quickly search and obtain information about cars.",
     tags: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Headless UI"],
     imageUrl: carhubImg,
-    projectUrl: "https://carhb.vercel.app/",
+    projectUrl: "https://carhb.netlify.app",
   },
   {
     title: "Companion AI",
