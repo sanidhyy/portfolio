@@ -5,5 +5,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: new URL('/', process.env.NEXT_PUBLIC_SITE_URL).href,
     },
+    {
+      url: new URL('/resume.pdf', process.env.NEXT_PUBLIC_SITE_URL).href,
+    },
   ];
 }
